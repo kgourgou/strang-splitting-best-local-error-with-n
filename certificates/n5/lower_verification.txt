@@ -1,0 +1,7 @@
+B: row sums zero, minimum off-diagonal = 8/5
+C: row sums zero, minimum off-diagonal = 9/10
+k=1: equality = True
+k=2: equality = True
+k=3: equality = False
+Independent exponential Taylor coefficients vanish through degree 4, not degree 5.
+EXACT LOCAL ORDER = 5.

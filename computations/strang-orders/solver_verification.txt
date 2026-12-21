@@ -1,0 +1,4 @@
+Fixed exact pair: order 7 query unsat
+Fixed exact pair: order 9 query sat
+  Reconstructed Markov matrices independently verified with SymPy.
+Fixed exact pair: order 11 query unsat

@@ -1,0 +1,77 @@
+Preparing Jordan partition (4, 1)
+  parameters 11 invariant dimension 6 centralizing dimension 5 upper order 7
+Preparing Jordan partition (3, 2)
+  parameters 15 invariant dimension 24 centralizing dimension 8 upper order 9
+Preparing Jordan partition (3, 1, 1)
+  parameters 16 invariant dimension 7 centralizing dimension 6 upper order 7
+Preparing Jordan partition (2, 2, 1)
+  parameters 20 invariant dimension 24 centralizing dimension 12 upper order 13
+Exact existence query: p13_2_2_1
+{
+  "n": 6,
+  "M": null,
+  "status": "unknown",
+  "lower_bound": 7,
+  "upper_bound": 13,
+  "reason": "timeout",
+  "queries": [
+    {
+      "order": 13,
+      "partition": [
+        2,
+        2,
+        1
+      ],
+      "result": "unknown",
+      "seconds": 2.8554341793060303,
+      "query": "p13_2_2_1.smt2",
+      "reason": "timeout"
+    }
+  ],
+  "pruned_partitions": [
+    {
+      "partition": [
+        5
+      ],
+      "reason": "exact once the first cancellation holds"
+    },
+    {
+      "partition": [
+        2,
+        1,
+        1,
+        1
+      ],
+      "reason": "rank-one moment theorem",
+      "maximum_order": 7
+    },
+    {
+      "partition": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "reason": "exact once the first cancellation holds"
+    }
+  ],
+  "partition_bounds": [
+    {
+      "partition": [
+        3,
+        2
+      ],
+      "upper_order": 9
+    },
+    {
+      "partition": [
+        2,
+        2,
+        1
+      ],
+      "upper_order": 13
+    }
+  ],
+  "solver_version": "5.1.0"
+}

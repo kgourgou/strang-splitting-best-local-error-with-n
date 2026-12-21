@@ -1,0 +1,2 @@
+All coefficients through degree six match the triple sum exactly.
+Full seven-state Markov witness: degrees zero to eight vanish, degree nine is nonzero.

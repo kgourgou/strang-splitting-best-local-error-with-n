@@ -1,0 +1,6 @@
+{
+  "elapsed_seconds": 0.13638520240783691,
+  "returncode": 0,
+  "stdout": "GROEBNER\n2*z12^3-3*z12^2*z24-3*z12*z24^2+2*z24^3-3*z12^2*z6+12*z12*z24*z6-3*z24^2*z6-3*z12*z6^2-3*z24*z6^2+2*z6^3+9*z12*z22+9*z22*z24-18*z22*z6-18*z12*z9+9*z24*z9+9*z6*z9+27*z7\nGB MEMBERSHIP VERIFIED\nZERO\n1\nZERO\n2\nZERO\n3\nZERO\n4\nZERO\n5\nZERO\n6\nZERO\n7\nZERO\n8\nZERO\n9\nZERO\n10\nZERO\n11\nZERO\n12\nZERO\n13\nALL CERTIFIED\n",
+  "stderr": ""
+}

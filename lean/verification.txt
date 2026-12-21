@@ -1,0 +1,3 @@
+'StrangBounds.strang_exact_of_commute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrangBounds.iterates_agree_on_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrangBounds.two_state_cubic_ne' depends on axioms: [propext, Classical.choice, Quot.sound]

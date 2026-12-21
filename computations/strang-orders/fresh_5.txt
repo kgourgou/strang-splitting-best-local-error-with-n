@@ -1,0 +1,45 @@
+Preparing Jordan partition (3, 1)
+  parameters 9 invariant dimension 5 centralizing dimension 4 upper order 5
+{
+  "n": 5,
+  "M": 5,
+  "status": "exact_linear_algebra",
+  "formal_proof": false,
+  "arithmetic": "rational linear algebra / exact NRA",
+  "queries": [],
+  "pruned_partitions": [
+    {
+      "partition": [
+        4
+      ],
+      "reason": "exact once the first cancellation holds"
+    },
+    {
+      "partition": [
+        2,
+        2
+      ],
+      "reason": "exact once the first cancellation holds"
+    },
+    {
+      "partition": [
+        2,
+        1,
+        1
+      ],
+      "reason": "rank-one moment theorem",
+      "maximum_order": 5
+    },
+    {
+      "partition": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "reason": "exact once the first cancellation holds"
+    }
+  ],
+  "partition_bounds": [],
+  "solver_version": "5.1.0"
+}

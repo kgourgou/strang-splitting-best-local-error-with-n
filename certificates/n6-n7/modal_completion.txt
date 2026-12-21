@@ -1,0 +1,9 @@
+All 8 task apps stopped, with zero containers/tasks.
+ap-4I2ekmbXFwRG9dCNyMyCzp stopped
+ap-vmYVNj7iq0alIA59xhNYhO stopped
+ap-MXdlYjBCHrYLFrjkG8wB44 stopped
+ap-hGj2dOTCwpmrR0vTDSJFya stopped
+ap-wGdNd5UNNCzEq5ROMDyuyu stopped
+ap-7fF7OwMRorOdZQFvWT8Vf4 stopped
+ap-KyzlnDNgKYvgtEYMNOrYtc stopped
+ap-9FV4mu5UFKQ11xZ3G6R00l stopped

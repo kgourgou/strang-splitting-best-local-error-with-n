@@ -1,0 +1,94 @@
+[
+  {
+    "partition": [
+      3,
+      1
+    ],
+    "order": 5,
+    "projection_preparation_seconds": 0.008874291001120582,
+    "legacy_build_seconds": 0.046928124997066334,
+    "optimized_build_seconds": 0.0028481670015025884,
+    "legacy_smt_bytes": 1978,
+    "optimized_smt_bytes": 1122,
+    "legacy_assertions": 17,
+    "optimized_assertions": 5
+  },
+  {
+    "partition": [
+      3,
+      1
+    ],
+    "order": 9,
+    "projection_preparation_seconds": 0.008874291001120582,
+    "legacy_build_seconds": 0.025727292006195057,
+    "optimized_build_seconds": 0.005147290998138487,
+    "legacy_smt_bytes": 7116,
+    "optimized_smt_bytes": 3648,
+    "legacy_assertions": 81,
+    "optimized_assertions": 25
+  },
+  {
+    "partition": [
+      3,
+      1,
+      1,
+      1
+    ],
+    "order": 5,
+    "projection_preparation_seconds": 0.0709917089989176,
+    "legacy_build_seconds": 0.03493779100244865,
+    "optimized_build_seconds": 0.009368457998789381,
+    "legacy_smt_bytes": 4284,
+    "optimized_smt_bytes": 3243,
+    "legacy_assertions": 37,
+    "optimized_assertions": 9
+  },
+  {
+    "partition": [
+      3,
+      1,
+      1,
+      1
+    ],
+    "order": 9,
+    "projection_preparation_seconds": 0.0709917089989176,
+    "legacy_build_seconds": 0.07207104100234574,
+    "optimized_build_seconds": 0.014728333000675775,
+    "legacy_smt_bytes": 17071,
+    "optimized_smt_bytes": 12227,
+    "legacy_assertions": 181,
+    "optimized_assertions": 45
+  },
+  {
+    "partition": [
+      2,
+      2,
+      1,
+      1
+    ],
+    "order": 5,
+    "projection_preparation_seconds": 0.22009970799990697,
+    "legacy_build_seconds": 0.039524125000752974,
+    "optimized_build_seconds": 0.0475975839945022,
+    "legacy_smt_bytes": 11056,
+    "optimized_smt_bytes": 10249,
+    "legacy_assertions": 37,
+    "optimized_assertions": 20
+  },
+  {
+    "partition": [
+      2,
+      2,
+      1,
+      1
+    ],
+    "order": 9,
+    "projection_preparation_seconds": 0.22009970799990697,
+    "legacy_build_seconds": 0.09001295900088735,
+    "optimized_build_seconds": 0.07742387500184122,
+    "legacy_smt_bytes": 64047,
+    "optimized_smt_bytes": 58758,
+    "legacy_assertions": 181,
+    "optimized_assertions": 144
+  }
+]

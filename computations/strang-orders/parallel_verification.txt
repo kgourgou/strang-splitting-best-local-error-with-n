@@ -1,0 +1,9 @@
+(3, 1) exact projection maps and JSON round trip verified
+(3, 1, 1, 1) exact projection maps and JSON round trip verified
+(2, 2, 1, 1) exact projection maps and JSON round trip verified
+Both encodings: fixed pair, order 7 unsat
+Both encodings: fixed pair, order 9 sat
+Both encodings: fixed pair, order 11 unsat
+Out-of-order result aggregation preserves unfinished upper bounds
+Resume hashes, corrupted-artifact rejection, and longer-timeout retries verified
+Balanced queue covers every job exactly once

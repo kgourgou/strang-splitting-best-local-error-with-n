@@ -1,0 +1,6 @@
+{
+  "elapsed_seconds": 0.044866323471069336,
+  "returncode": 0,
+  "stdout": "GROEBNER\n2*z14^3-3*z14^2*z28-3*z14*z28^2+2*z28^3-18*z14*z29*z34+9*z28*z29*z34+27*z29*z34*z35-3*z14^2*z7+12*z14*z28*z7-3*z28^2*z7-18*z29*z34*z7-3*z14*z7^2-3*z28*z7^2+2*z7^3-18*z10*z14+9*z14*z26+9*z10*z28+9*z26*z28+27*z29*z32+27*z11*z34+9*z10*z7-18*z26*z7+27*z8\nGB MEMBERSHIP VERIFIED\nZERO\n1\nZERO\n2\nZERO\n3\nZERO\n4\nZERO\n5\nZERO\n6\nNONZERO\n7\n0,0,0,H[1,4],0,0,\n0,0,0,0,     0,0,\n0,0,0,0,     0,0,\n0,0,0,0,     0,0,\n0,0,0,0,     0,0,\n0,0,0,0,     0,0 \n",
+  "stderr": ""
+}

@@ -1,0 +1,15 @@
+4_1 space dimension 6 centralizing dimension 5 verified
+3_2 space dimension 24 centralizing dimension 8 verified
+3_1_1 space dimension 7 centralizing dimension 6 verified
+5_1 space dimension 7 centralizing dimension 6 verified
+4_2 space dimension 13 centralizing dimension 8 verified
+4_1_1 space dimension 8 centralizing dimension 7 verified
+3_3 space dimension 12 centralizing dimension 8 verified
+3_1_1_1 space dimension 9 centralizing dimension 8 verified
+3_2_1 space dimension 35 centralizing dimension 13 verified
+branch_b0 space dimension 29 centralizing dimension 12 verified
+branch_b1 space dimension 11 centralizing dimension 9 verified
+branch_b2 space dimension 11 centralizing dimension 9 verified
+branch_b3 space dimension 29 centralizing dimension 12 verified
+square_canonical_5 space dimension 7 centralizing dimension 6 verified
+square_canonical_6 space dimension 9 centralizing dimension 8 verified

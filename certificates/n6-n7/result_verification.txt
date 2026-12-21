@@ -1,0 +1,14 @@
+3_2 rational ideal membership and 8 Krylov conditions verified
+3_1_1 rational ideal membership and 6 Krylov conditions verified
+5_1 rational ideal membership and 6 Krylov conditions verified
+4_2 rational ideal membership and 8 Krylov conditions verified
+square_canonical_5 rational ideal membership and 13 Krylov conditions verified
+upper9_3_1_1_1 rational ideal membership and 8 Krylov conditions verified
+upper9_square_canonical_6 rational ideal membership and 8 Krylov conditions verified
+branch_b0 rational ideal membership and 12 Krylov conditions verified
+branch_b1 rational ideal membership and 9 Krylov conditions verified
+branch_b2 rational ideal membership and 9 Krylov conditions verified
+branch_b3 rational ideal membership and 12 Krylov conditions verified
+4_1 local exact polynomial verification completed
+4_1_1 local exact polynomial verification completed
+3_3 local exact polynomial verification completed

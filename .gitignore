@@ -1,0 +1,5 @@
+.lake/
+__pycache__/
+.cache/
+.DS_Store
+computations/strang-orders/runs/

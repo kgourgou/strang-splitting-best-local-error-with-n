@@ -1,0 +1,21 @@
+ring R=0,(z1,z10,z11,z14,z15,z2,z21,z26,z27,z28,z29,z3,z32,z33,z34,z35,z4,z5,z7,z8,z9),dp;
+matrix B[6][6]=2*z14/3 - z21 + 2*z28/3 - z35 + 2*z7/3,z1,z2,z3,z4,z5,0,-z35 + z7,z8,z9,z10,z11,0,0,z14 - z35,z15,1,0,0,0,0,z21 - z35,0,0,0,1,z26,z27,z28 - z35,z29,0,0,z32,z33,z34,0;
+matrix N[6][6]=0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0;
+matrix V=N; matrix H; ideal I; int k;
+for(k=1;k<=7;k++) {
+ V=B*V-V*B;
+ if(k==3 || k==5 || k==7) { H=N*V-V*N; I=I+ideal(H); }
+}
+I=simplify(I,2); ideal G=std(I);
+"GROEBNER";print(G);
+matrix membership=lift(I,G);matrix Im=matrix(I); matrix Gm=matrix(G);
+if(size(simplify(ideal(Im*membership-Gm),2))!=0) { "MEMBERSHIP FAILURE";quit; }
+"GB MEMBERSHIP VERIFIED";
+V=N;int bad=0;
+for(k=1;k<=8;k++) {
+ V=reduce(B*V-V*B,G);H=reduce(N*V-V*N,G);
+ if(size(simplify(ideal(H),2))!=0) {bad=1;"NONZERO";print(k);print(H);break;}
+ "ZERO";print(k);
+}
+if(bad==0) {"ALL CERTIFIED";}
+quit;

@@ -1,0 +1,25 @@
+{
+  "n": 3,
+  "M": 3,
+  "status": "exact_linear_algebra",
+  "formal_proof": false,
+  "arithmetic": "rational linear algebra / exact NRA",
+  "queries": [],
+  "pruned_partitions": [
+    {
+      "partition": [
+        2
+      ],
+      "reason": "exact once the first cancellation holds"
+    },
+    {
+      "partition": [
+        1,
+        1
+      ],
+      "reason": "exact once the first cancellation holds"
+    }
+  ],
+  "partition_bounds": [],
+  "solver_version": "5.1.0"
+}

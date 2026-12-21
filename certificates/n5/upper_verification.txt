@@ -1,0 +1,12 @@
+regular_4: exhaustive ker(ad_N^2) dimension 7
+  [B,N] is polynomial in N: exactness for every parameter value.
+jordan_3_1: exhaustive ker(ad_N^2) dimension 10
+  Polynomial Krylov recurrence verified for {'a5': '0'}
+  Polynomial Krylov recurrence verified for {'a7': '0'}
+  Polynomial Krylov recurrence verified for {'a9': 'a3'}
+square_zero_rank2: exhaustive ker(ad_N^2) dimension 12
+  Centralizing upper-right matrix subspace is ad_B-invariant.
+square_zero_rank1: exhaustive ker(ad_N^2) dimension 15
+  H3=2*m3*N-3*m2*(N*B+B*N), trace(B*H3)=-6*m2^2.
+  H3=0 forces m2=m3=0; Cayley-Hamilton then kills every moment.
+ALL EXACT UPPER-BOUND CERTIFICATES PASSED.

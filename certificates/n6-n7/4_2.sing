@@ -1,0 +1,28 @@
+// Jordan (4, 2); exhaustive ker(ad_N^2); scalar shift removed.
+ring R=0,(a0,a1,a2,a3,a4,a5,a6,a7,a8,a9,a10,a11,a12,a13,a14,a15,a16,a17),dp;
+matrix B[6][6]=-2*a10 - a17 + 3*a7,2*a4 - a8,a0,a1,a2,a3,0,-a10 - a17 + 2*a7,a4,a5,a9/2,a6,0,0,-a17 + a7,a8,0,a9,0,0,0,a10 - a17,0,0,0,2*a15,a11,a12,a13 - a17,a14,0,0,a15,a16,0,0;
+matrix N[6][6]=0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0;
+matrix V=N; matrix H;
+ideal I;
+int k;
+for(k=1;k<=5;k++) {
+ V=B*V-V*B;
+ if(k==3 || k==5) { H=N*V-V*N; I=I+ideal(H); }
+}
+I=simplify(I,2);
+ideal G=std(I);
+"GROEBNER";print(G);
+matrix membership=lift(I,G);
+matrix Im=matrix(I); matrix Gm=matrix(G);
+if(size(simplify(ideal(Im*membership-Gm),2))!=0) { "MEMBERSHIP FAILURE";quit; }
+"GB MEMBERSHIP VERIFIED";
+V=N;
+int bad=0;
+for(k=1;k<=8;k++) {
+ V=reduce(B*V-V*B,G);
+ H=reduce(N*V-V*N,G);
+ if(size(simplify(ideal(H),2))!=0) { bad=1; "NONZERO";print(k);print(H);break; }
+ "ZERO";print(k);
+}
+if(bad==0) { "ALL CERTIFIED"; }
+quit;

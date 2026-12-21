@@ -1,0 +1,169 @@
+Preparing Jordan partition (6, 1)
+  parameters 15 invariant dimension 8 centralizing dimension 7 upper order 9
+Preparing Jordan partition (5, 2)
+  parameters 19 invariant dimension 14 centralizing dimension 9 upper order 11
+Preparing Jordan partition (5, 1, 1)
+  parameters 20 invariant dimension 9 centralizing dimension 8 upper order 9
+Preparing Jordan partition (4, 3)
+  parameters 23 invariant dimension 48 centralizing dimension 12 upper order 13
+Preparing Jordan partition (4, 2, 1)
+  parameters 26 invariant dimension 35 centralizing dimension 13 upper order 15
+Preparing Jordan partition (4, 1, 1, 1)
+  parameters 27 invariant dimension 10 centralizing dimension 9 upper order 11
+Preparing Jordan partition (3, 3, 1)
+  parameters 28 invariant dimension 16 centralizing dimension 12 upper order 13
+Preparing Jordan partition (3, 2, 2)
+  parameters 32 invariant dimension 48 centralizing dimension 18 upper order 19
+Preparing Jordan partition (3, 2, 1, 1)
+  parameters 35 invariant dimension 48 centralizing dimension 20 upper order 21
+Preparing Jordan partition (3, 1, 1, 1, 1)
+  parameters 36 invariant dimension 11 centralizing dimension 10 upper order 11
+Preparing Jordan partition (2, 2, 2, 1)
+  parameters 39 invariant dimension 48 centralizing dimension 24 upper order 25
+Preparing Jordan partition (2, 2, 1, 1, 1)
+  parameters 44 invariant dimension 48 centralizing dimension 28 upper order 29
+Exact existence query: p29_2_2_1_1_1
+{
+  "n": 8,
+  "M": null,
+  "status": "unknown",
+  "lower_bound": 9,
+  "upper_bound": 29,
+  "reason": "timeout",
+  "queries": [
+    {
+      "order": 29,
+      "partition": [
+        2,
+        2,
+        1,
+        1,
+        1
+      ],
+      "result": "unknown",
+      "seconds": 5.95283579826355,
+      "query": "p29_2_2_1_1_1.smt2",
+      "reason": "timeout"
+    }
+  ],
+  "pruned_partitions": [
+    {
+      "partition": [
+        7
+      ],
+      "reason": "exact once the first cancellation holds"
+    },
+    {
+      "partition": [
+        2,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "reason": "rank-one moment theorem",
+      "maximum_order": 9
+    },
+    {
+      "partition": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "reason": "exact once the first cancellation holds"
+    }
+  ],
+  "partition_bounds": [
+    {
+      "partition": [
+        5,
+        2
+      ],
+      "upper_order": 11
+    },
+    {
+      "partition": [
+        4,
+        3
+      ],
+      "upper_order": 13
+    },
+    {
+      "partition": [
+        4,
+        2,
+        1
+      ],
+      "upper_order": 15
+    },
+    {
+      "partition": [
+        4,
+        1,
+        1,
+        1
+      ],
+      "upper_order": 11
+    },
+    {
+      "partition": [
+        3,
+        3,
+        1
+      ],
+      "upper_order": 13
+    },
+    {
+      "partition": [
+        3,
+        2,
+        2
+      ],
+      "upper_order": 19
+    },
+    {
+      "partition": [
+        3,
+        2,
+        1,
+        1
+      ],
+      "upper_order": 21
+    },
+    {
+      "partition": [
+        3,
+        1,
+        1,
+        1,
+        1
+      ],
+      "upper_order": 11
+    },
+    {
+      "partition": [
+        2,
+        2,
+        2,
+        1
+      ],
+      "upper_order": 25
+    },
+    {
+      "partition": [
+        2,
+        2,
+        1,
+        1,
+        1
+      ],
+      "upper_order": 29
+    }
+  ],
+  "solver_version": "5.1.0"
+}

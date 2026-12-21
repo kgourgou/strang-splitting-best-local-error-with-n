@@ -1,0 +1,6 @@
+{
+  "elapsed_seconds": 0.018569231033325195,
+  "returncode": 0,
+  "stdout": "GROEBNER\n2*a5*a8*a11-a5*a10*a11-a5*a11*a13\nGB MEMBERSHIP VERIFIED\nZERO\n1\nZERO\n2\nZERO\n3\nZERO\n4\nZERO\n5\nZERO\n6\nALL CERTIFIED\n",
+  "stderr": ""
+}

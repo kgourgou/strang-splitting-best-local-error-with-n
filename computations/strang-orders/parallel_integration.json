@@ -1,0 +1,46 @@
+{
+  "checks_passed": [
+    "Python source compilation",
+    "Exact compressed projection identities for three Jordan partitions",
+    "Legacy/optimized encodings agree at orders 7, 9, 11 on the fixed order-nine pair",
+    "Aggregation keeps unfinished higher orders unresolved",
+    "Cache artifact hashes, retry preservation, corruption rejection, longer-timeout retry",
+    "Balanced job queue coverage",
+    "Local/Modal SAT witness equality and exported-query hashes",
+    "Modal preparation and budget cancellation"
+  ],
+  "local_modal_witness_hash": "2b6d818a24e34e805979673e7c3b468b9b1d4022bed57477426f9a414ab8eb1d",
+  "modal_cancellation": {
+    "result": "unknown",
+    "reason": "wall_budget"
+  },
+  "modal_apps": [
+    {
+      "app_id": "ap-aFspk2WBl6ofMqvSSnz7u7",
+      "state": "stopped",
+      "tasks": "0"
+    },
+    {
+      "app_id": "ap-IoIeR6UBvZoDmwTuW3hiwl",
+      "state": "stopped",
+      "tasks": "0"
+    },
+    {
+      "app_id": "ap-LKRo2CDZADt7hRdUA5hiqM",
+      "state": "stopped",
+      "tasks": "0"
+    },
+    {
+      "app_id": "ap-ZxYndVKaKmswcU8LkjWSdh",
+      "state": "stopped",
+      "tasks": "0"
+    }
+  ],
+  "benchmark_file": "optimization_benchmark.json",
+  "latest_bounded_n8_result": {
+    "M": null,
+    "lower_bound": 9,
+    "upper_bound": 29,
+    "note": "A short integration run, not a determination of M8."
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "n": 6,
+  "M": 7,
+  "status": "certified_lookup",
+  "source": "README.md and the sibling strang-m5/strang-m67 certificates",
+  "fresh_computation": false
+}
